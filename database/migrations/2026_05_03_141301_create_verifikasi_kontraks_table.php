@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
 
             $table->foreignId('kontrak_id')
-                  ->constrained('kontrak_perkuliahan')
+                  ->constrained('kontrak_perkuliahans')
                   ->cascadeOnDelete();
 
             $table->foreignId('mahasiswa_id')
